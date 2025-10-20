@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.sqcapp.controller.AnalysisController"
+      spacing="15" alignment="CENTER" style="-fx-padding: 20;">
+    <Label text="Batch Analysis" style="-fx-font-size: 18; -fx-font-weight: bold;" />
+    <Button fx:id="analyzeButton" text="Analyze CSV File" onAction="#onAnalyzeCSV" />
+    <Label fx:id="verdictLabel" style="-fx-font-size: 20;" />
+    <Label fx:id="explanationLabel" wrapText="true" style="-fx-text-fill: #333;" />
+    <Label fx:id="summaryLabel" style="-fx-text-fill: #666;" />
+</VBox>
